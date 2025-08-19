@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Eating Plans{% endblock %}
+
+{% block content %}
+    <h1>Eating Plans</h1>
+    <ul>
+        {% for plan in plans %}
+            <li><a href="{{ url_for('view_plan', plan_name=plan.name) }}">{{ plan.name }}</a></li>
+        {% endfor %}
+    </ul>
+
+    <h2>Create a New Plan</h2>
+    <form action="{{ url_for('add_plan') }}" method="post">
+        <label for="plan_name">Plan Name:</label>
+        <input type="text" id="plan_name" name="plan_name" required>
+        <button type="submit">Create Plan</button>
+    </form>
+
+    <h2>Shopping List</h2>
+    <a href="{{ url_for('generate_shopping_list') }}">Generate Shopping List for All Plans</a>
+{% endblock %}

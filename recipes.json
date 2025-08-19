@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Test Recipe",
+        "portions": 1,
+        "ingredients": [
+            {
+                "name": "Chicken",
+                "quantity": 100.0,
+                "unit": "g"
+            }
+        ],
+        "instructions": ""
+    }
+]

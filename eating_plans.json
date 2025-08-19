@@ -1,0 +1,64 @@
+[
+    {
+        "name": "My First Plan",
+        "daily_meals": {
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [],
+            "Friday": [],
+            "Saturday": [],
+            "Sunday": []
+        }
+    },
+    {
+        "name": "My Test Plan",
+        "daily_meals": {
+            "Monday": [
+                {
+                    "name": "Scrambled Eggs",
+                    "portions": 1,
+                    "ingredients": [],
+                    "instructions": ""
+                }
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [],
+            "Friday": [],
+            "Saturday": [],
+            "Sunday": []
+        }
+    },
+    {
+        "name": "Test Plan",
+        "daily_meals": {
+            "Monday": [
+                {
+                    "name": "Test Recipe",
+                    "portions": 1,
+                    "ingredients": [],
+                    "instructions": ""
+                }
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [],
+            "Friday": [],
+            "Saturday": [],
+            "Sunday": []
+        }
+    },
+    {
+        "name": "Test Plan",
+        "daily_meals": {
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [],
+            "Friday": [],
+            "Saturday": [],
+            "Sunday": []
+        }
+    }
+]
