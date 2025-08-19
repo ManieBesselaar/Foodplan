@@ -81,13 +81,16 @@ def view_recipe(recipe_name):
 @app.route('/recipe/<recipe_name>/search', methods=['POST'])
 def search_food(recipe_name):
     recipe = next((r for r in recipe_manager.recipes if r.name == recipe_name), None)
-    if recipe:
-        search_query = request.form.get('search_query')
-        if search_query:
-            search_results = api_client.search_food(search_query)
-            return render_template('recipe.html', recipe=recipe, search_results=search_results.get('foods', []))
-        return redirect(url_for('view_recipe', recipe_name=recipe.name))
-    return "Recipe not found", 404
+    if not recipe:
+        return "Recipe not found", 404
+
+    search_query = request.form.get('search_query')
+    if search_query:
+        search_results = api_client.search_food(search_query)
+        nutrition = nutrition_calculator.calculate_recipe_nutrition(recipe)
+        return render_template('recipe.html', recipe=recipe, nutrition=nutrition, search_results=search_results.get('foods', []))
+
+    return redirect(url_for('view_recipe', recipe_name=recipe.name))
 
 @app.route('/recipe/<recipe_name>/add_ingredient', methods=['POST'])
 def add_ingredient(recipe_name):
